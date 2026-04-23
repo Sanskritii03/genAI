@@ -1,0 +1,28 @@
+AI Email Agent
+A conversational AI agent built with LangChain, LangGraph, and Mistral AI that can send emails on your behalf through natural language commands.
+
+🚀 Features
+
+💬 Interactive CLI chat interface
+🤖 Powered by Mistral AI (mistral-small-latest)
+📨 Sends emails via natural language instructions
+🛠️ Tool-calling agent using LangGraph's createReactAgent
+🧠 Maintains conversation history across turns
+
+
+🗂️ Project Structure
+├── index.js          # Main entry point — agent + chat loop
+├── mail.service.js   # Email sending logic (Nodemailer)
+├── .env              # Environment variables
+└── package.json
+
+Dependencies
+Package
+Purpose@langchain/mistralaiMistral AI chat model@langchain/coreMessages, 
+tools,
+prompts@langchain/langgraphcreateReactAgent for tool 
+calling nodemailerEmail sending
+zod Schema 
+validation for tools
+dotenv
+Environment variable management
